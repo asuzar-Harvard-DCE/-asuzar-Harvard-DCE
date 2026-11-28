@@ -18,7 +18,7 @@ Channel graduate-level academic study across Biology, Chemistry, Computer Scienc
 
 Core Values
 |--------------------------------|
-| Interdisciplinary Scholarship | 
+| Interdisciplinary Studies | 
 | Academic Responsibility | 
 | Autonomy | Strategic Independence |
 | Scientific Discovery | 
