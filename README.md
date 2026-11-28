@@ -12,7 +12,7 @@ I established Ingenuity Laboratory to facilitate research, development, testing,
 
 Mission
 
-Channel graduate-level academic study across Biology, Chemistry, Computer Science, Engineering Sciences, Mathematics, Statistics and Auxiliary studies into structured R&D practice — pursuing discovery, invention, and innovation through disciplined inquiry, ethical stewardship, and strategic autonomy.
+Channel graduate-level academic study across Biology, Chemistry, Computer Science, Engineering Sciences, Mathematics, Statistics and Complementary studies into structured R&D practice — pursuing discovery, invention, and innovation through disciplined inquiry, ethical stewardship, and strategic autonomy.
 
 ---
 
