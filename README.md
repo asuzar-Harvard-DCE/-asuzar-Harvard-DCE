@@ -40,7 +40,7 @@ Contact
 
 ---
 
-*Ingenuity Laboratory is operated as my student-led academic program. All repositories reflect my own independent research and preliminary research exercises outside of the classroom, and completed coursework assignments from my studies at Harvard DCE in which public access to assigned work is encouraged.*
+*Ingenuity Laboratory is operated as my student-led academic program. All repositories reflect my own independent research and preliminary r&d examples from outside of the classroom, and completed coursework assignments from my studies at Harvard DCE in which public access to assigned work is encouraged.*
 
 *AI tools: Harvard AI Sandbox, Lumo.*
 
