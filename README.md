@@ -39,8 +39,7 @@ Contact
 - Location: Bay Area, CA (Mountain View)
 
 ---
+Ingenuity Laboratory is operated as my student-led academic program. All repositories reflect my own independent research and preliminary r&d examples from outside of the classroom, and completed coursework assignments from my studies at Harvard DCE only from courses in which public access to assigned work is formally encouraged or required.
 
-*Ingenuity Laboratory is operated as my student-led academic program. All repositories reflect my own independent research and preliminary r&d examples from outside of the classroom, and completed coursework assignments from my studies at Harvard DCE only from courses in which public access to assigned work is formally encouraged or required.*
-
-*AI tools: Harvard AI Sandbox, Lumo.*
+AI tools: Harvard AI Sandbox, Lumo.
 
