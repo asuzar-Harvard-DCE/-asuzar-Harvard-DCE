@@ -1,6 +1,6 @@
 Ingenuity Laboratory
 
-Status: Academic Graduate studies
+Status: Academic graduate studies
 
 ---
 
