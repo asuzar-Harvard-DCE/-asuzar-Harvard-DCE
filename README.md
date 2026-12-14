@@ -6,7 +6,7 @@ Status: Academic graduate studies
 
 Overview
 
-I established Ingenuity Laboratory to facilitate research, development, scientific experimentation, testing, validation, underpinned by rigorous focus on ethics, integrity, and effectiveness derived from academic studies as a graduate student at Harvard DCE.
+I established Ingenuity Laboratory to facilitate research, development, scientific experimentation, testing and validation, underpinned by rigorous focus on ethics, integrity, and effectiveness derived from academic studies as a graduate student at Harvard DCE.
 
 ---
 
