@@ -43,3 +43,11 @@ Ingenuity Laboratory is operated as my student-led academic program. All reposit
 
 AI tools: Harvard AI Sandbox, Lumo.
 
+---
+License
+
+This project is released under the [MIT License](./LICENSE).
+Expository examples and materials by Aaron Suzar, Ingenuity Laboratory.
+
+Copyright © 2026 Aaron Suzar
+
