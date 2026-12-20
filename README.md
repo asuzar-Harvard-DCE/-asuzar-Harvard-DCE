@@ -46,7 +46,7 @@ AI tools: Harvard AI Sandbox, Lumo.
 ---
 License
 
-This project is released under the [MIT License](./License.txt).
+This project is released under the [MIT License](./LICENSE.txt).
 Expository examples and materials by Aaron Suzar, Ingenuity Laboratory.
 
 Copyright © 2026 Aaron Suzar
